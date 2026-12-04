@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="punchplay_help">Oynatıcıda izlediğin film ve bölümleri ücretsiz takip servisi PunchPlay\'de izlendi olarak işaretler. Filmler, Diziler veya Anime sekmesinden açılan yapımlar için.</string>
+    <string name="punchplay_disconnect_title">PunchPlay bağlantısı kesilsin mi?</string>
+    <string name="punchplay_disconnect_msg">AnantPlay artık izlediklerini PunchPlay\'e bildirmez. PunchPlay geçmişin kalır.</string>
+    <string name="punchplay_connect">PunchPlay\'e bağlan</string>
+    <string name="punchplay_offline">PunchPlay\'e ulaşılamıyor. WARP\'ı kontrol edip tekrar dene.</string>
+    <string name="punchplay_connected">PunchPlay bağlandı</string>
+    <string name="punchplay_expired">Kodun süresi doldu. Bunu kapat ve yeni kod için PunchPlay\'e tekrar bas.</string>
+    <string name="punchplay_refused">PunchPlay isteği reddetti. Bunu kapatıp tekrar dene.</string>
+    <string name="punchplay_marked">PunchPlay\'de izlendi olarak işaretlendi</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="trakt_help">Oynatıcıda izlediğin film ve bölümleri ücretsiz takip servisi Trakt\'ta izlendi olarak işaretler. Filmler, Diziler veya Anime sekmesinden açılan yapımlar için.</string>
+    <string name="trakt_disconnect_title">Trakt bağlantısı kesilsin mi?</string>
+    <string name="trakt_disconnect_msg">AnantPlay artık izlediklerini Trakt\'a bildirmez. Trakt geçmişin kalır.</string>
+    <string name="trakt_connect">Trakt\'a bağlan</string>
+    <string name="trakt_offline">Trakt\'a ulaşılamıyor. WARP\'ı kontrol edip tekrar dene.</string>
+    <string name="trakt_connected">Trakt bağlandı</string>
+    <string name="trakt_expired">Kodun süresi doldu. Bunu kapat ve yeni kod için Trakt\'a tekrar bas.</string>
+    <string name="trakt_refused">Trakt isteği reddetti. Bunu kapatıp tekrar dene.</string>
+    <string name="trakt_marked">Trakt\'ta izlendi olarak işaretlendi</string>
+    <string name="anilist_help">Oynatıcıda anime bölümü izlediğinde AniList\'teki ilerlemeni günceller. Anime sekmesinden açılan yapımlar için. Girişi AniList\'in kendi sayfasında yaparsın.</string>
+    <string name="anilist_disconnect_title">AniList bağlantısı kesilsin mi?</string>
+    <string name="anilist_disconnect_msg">AnantPlay artık AniList\'i güncellemez. Listen kalır.</string>
+    <string name="anilist_connected">AniList bağlandı</string>
+    <string name="anilist_marked">AniList ilerlemesi güncellendi</string>
+    <string name="mal_help">Oynatıcıda anime bölümü izlediğinde MyAnimeList\'teki ilerlemeni günceller. Anime sekmesinden açılan yapımlar için. Girişi MyAnimeList\'in kendi sayfasında yaparsın.</string>
+    <string name="mal_disconnect_title">MyAnimeList bağlantısı kesilsin mi?</string>
+    <string name="mal_disconnect_msg">AnantPlay artık MyAnimeList\'i güncellemez. Listen kalır.</string>
+    <string name="mal_connected">MyAnimeList bağlandı</string>
+    <string name="mal_marked">MyAnimeList ilerlemesi güncellendi</string>
+    <string name="tracker_signin_failed">Giriş tamamlanmadı. Tekrar dene.</string>
+</resources>

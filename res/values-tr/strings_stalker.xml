@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stalker_button">Stalker portalı (MAC)</string>
+    <string name="stalker_title">Stalker portalı</string>
+    <string name="stalker_msg">IPTV sağlayıcının verdiği portal adresi ve MAC adresi (MAG kutusu girişi)</string>
+    <string name="stalker_portal_hint">Portal, örn. http://example.com:8080/c/</string>
+    <string name="stalker_mac_hint">MAC adresi, örn. 00:1A:79:12:34:56</string>
+    <string name="stalker_bad_mac">MAC adresi altı çiftten oluşur, örn. 00:1A:79:12:34:56</string>
+    <string name="stalker_cant_sign_in">Giriş yapılamıyor: portal adresini ve MAC adresini kontrol et</string>
+    <string name="stalker_no_link">Portal bu kanal için bağlantı vermedi. Biraz sonra tekrar dene.</string>
+</resources>

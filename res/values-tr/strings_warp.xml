@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="warp_dns_title">WARP DNS</string>
+    <string name="warp_dns_help">WARP\'ın Cloudflare adresini soracağı DNS. Otomatik çoğu ağda çalışır; WARP bağlanamıyorsa internet sağlayıcının DNS\'ini yaz.</string>
+    <string name="warp_dns_hint">Virgülle ayrılmış DNS sunucu adresleri, örneğin 87.101.204.72</string>
+    <string name="warp_dns_auto">Otomatik</string>
+    <string name="warp_dns_save">Kaydet</string>
+    <string name="warp_dns_msg">WARP\'ın Cloudflare\'i aradığı yer. Sağlayıcının DNS adresleri modeminin durum sayfasındadır. Otomatik için boş bırak (ağının DNS\'i ve genel DNS\'ler).</string>
+    <string name="warp_failed_restart">WARP bağlanamadı. İnternetini kontrol edip uygulamayı yeniden başlat.</string>
+    <string name="net_failed_restart">Bağlantı yok. İnternetini kontrol edip uygulamayı yeniden başlat.</string>
+</resources>
